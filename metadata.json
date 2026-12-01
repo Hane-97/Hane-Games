@@ -1,0 +1,6 @@
+{
+  "name": "Game Shelf",
+  "description": "自分が作ったゲームのURLを登録してすぐ開ける、GitHub Pages対応の個人用ゲーム一覧サイト。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
