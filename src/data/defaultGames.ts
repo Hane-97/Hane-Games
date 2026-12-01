@@ -2,6 +2,16 @@ import type { GameItem } from '../types/game';
 
 export const DEFAULT_GAMES: GameItem[] = [
   {
+    id: 'umdrehen-100',
+    title: 'UMDREHEN 100',
+    url: 'https://hane-97.github.io/UMDREHEN100/',
+    description: '合計値トップか「100の倍数」を目指し、10ptで1〜100のカードをめくり合う心理戦。',
+    coverUrl: './assets/aistudio/IMG_2894_dcf6de37.jpeg',
+    year: '2026',
+    meta: '2〜8人用',
+    createdAt: 1796085000000,
+  },
+  {
     id: 'mini-match',
     title: 'ミニマッチ',
     url: 'https://hane-97.github.io/Mini-match/',
